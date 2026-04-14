@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>AnimeFlix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hamburger" onclick="toggleSidebar()">☰</div>
+
+<div class="sidebar" id="sidebar">
+  <h2>AnimeFlix</h2>
+  <a onclick="goHome()">🏠 Home</a>
+  <a onclick="showGenre()">🎭 Genre</a>
+  <a onclick="showFavorite()">❤️ Favorite</a>
+</div>
+
+<div class="main" id="mainContent"></div>
+
+<div class="player" id="player">
+  <iframe id="videoFrame" allowfullscreen></iframe>
+  <div class="controls">
+    <button onclick="saveFav()">❤️ Save</button>
+    <button onclick="closePlayer()">❌</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

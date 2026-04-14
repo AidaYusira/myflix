@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+/* sidebar */
+.sidebar {
+  position: fixed;
+  width: 220px;
+  height: 100%;
+  background: #020617;
+  padding: 20px;
+  transform: translateX(-100%);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+.sidebar.active { transform: translateX(0); }
+
+.sidebar a {
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+/* hamburger */
+.hamburger {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  font-size: 28px;
+  z-index: 3000;
+  cursor: pointer;
+}
+
+/* main */
+.main {
+  margin-left: 60px;
+  padding: 20px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 350px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+
+/* slider btn */
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px;
+  background: rgba(0,0,0,0.5);
+}
+.left { left: 10px; }
+.right { right: 10px; }
+
+/* ROW */
+.row-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+}
+
+/* CARD */
+.card {
+  min-width: 150px;
+}
+
+.card img {
+  width: 150px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.1);
+}
+
+/* 🎭 GENRE SLIDER (INI YANG KAMU BUTUH BANGET) */
+.genre-slider {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+.genre-card {
+  min-width: 130px;
+  height: 80px;
+  background: linear-gradient(135deg, #1e293b, #334155);
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.genre-card:hover {
+  transform: scale(1.1);
+  background: #475569;
+}
+
+/* tombol terakhir */
+.see-all {
+  background: #e11d48;
+}
+
+/* PLAYER */
+.player {
+  display: none;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.player iframe {
+  width: 90%;
+  height: 80%;
+}
